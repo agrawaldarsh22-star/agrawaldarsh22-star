@@ -1,0 +1,2229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darsh Agrawal | Future Billionaire | Innovator | Leader</title>
+  <meta name="description" content="Darsh Agrawal - State Topper, Chess National Player, Student Leader, Olympiad Ranker and future builder." />
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+    :root{
+      --bg:#050505;
+      --bg-soft:#0b0b0b;
+      --card:#101010;
+      --card-2:#0d0d0d;
+      --gold:#f2b11a;
+      --gold-2:#ffd45e;
+      --gold-3:#fff1b8;
+      --text:#f6f6f6;
+      --muted:#cfcfcf;
+      --line:rgba(242,177,26,.18);
+      --line-2:rgba(242,177,26,.34);
+      --shadow:0 25px 70px rgba(0,0,0,.45);
+      --radius:28px;
+      --header-h:84px;
+      --max:1320px;
+      --ease:.35s cubic-bezier(.2,.8,.2,1);
+    }
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background:
+        radial-gradient(circle at 12% 10%, rgba(242,177,26,.11), transparent 24%),
+        radial-gradient(circle at 88% 18%, rgba(255,212,94,.09), transparent 22%),
+        radial-gradient(circle at 50% 110%, rgba(242,177,26,.06), transparent 34%),
+        linear-gradient(180deg,#020202 0%, #070707 45%, #030303 100%);
+      color:var(--text);
+      overflow-x:hidden;
+      position:relative;
+      line-height:1.65;
+    }
+
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      background:
+        linear-gradient(rgba(255,255,255,.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.02) 1px, transparent 1px);
+      background-size:68px 68px;
+      mask-image:radial-gradient(circle at center, black 30%, transparent 90%);
+      opacity:.32;
+      z-index:-6;
+    }
+
+    .aurora{
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      z-index:-5;
+      overflow:hidden;
+    }
+
+    .aurora span{
+      position:absolute;
+      width:38vw;
+      height:38vw;
+      border-radius:50%;
+      filter:blur(85px);
+      opacity:.15;
+      animation:blob 16s ease-in-out infinite alternate;
+    }
+
+    .aurora span:nth-child(1){
+      top:-8%;
+      left:-8%;
+      background:radial-gradient(circle, rgba(242,177,26,.85), transparent 62%);
+    }
+
+    .aurora span:nth-child(2){
+      top:8%;
+      right:-10%;
+      background:radial-gradient(circle, rgba(255,212,94,.7), transparent 62%);
+      animation-delay:2s;
+    }
+
+    .aurora span:nth-child(3){
+      bottom:-18%;
+      left:32%;
+      background:radial-gradient(circle, rgba(242,177,26,.5), transparent 60%);
+      animation-delay:5s;
+    }
+
+    @keyframes blob{
+      0%{transform:translate(0,0) scale(1)}
+      50%{transform:translate(28px,-28px) scale(1.08)}
+      100%{transform:translate(-18px,22px) scale(.96)}
+    }
+
+    a{
+      color:inherit;
+      text-decoration:none;
+    }
+
+    .container{
+      width:min(var(--max), calc(100% - 2rem));
+      margin:auto;
+    }
+
+    section{
+      padding:6.6rem 0;
+      position:relative;
+      scroll-margin-top:110px;
+    }
+
+    .glass{
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.025)),
+        linear-gradient(135deg, rgba(242,177,26,.05), transparent 45%);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      backdrop-filter:blur(12px);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .glass::before{
+      content:"";
+      position:absolute;
+      left:0;
+      right:0;
+      bottom:0;
+      height:1px;
+      background:linear-gradient(90deg, transparent, rgba(242,177,26,.85), transparent);
+      opacity:.75;
+    }
+
+    .glow-border::after{
+      content:"";
+      position:absolute;
+      inset:-1px;
+      border-radius:inherit;
+      padding:1px;
+      background:linear-gradient(135deg, rgba(255,212,94,.45), rgba(242,177,26,.14), transparent 60%);
+      -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite:xor;
+      mask-composite:exclude;
+      pointer-events:none;
+      opacity:.55;
+    }
+
+    .shine::after{
+      content:"";
+      position:absolute;
+      top:-130%;
+      left:-120%;
+      width:120%;
+      height:240%;
+      background:linear-gradient(120deg, transparent 0%, rgba(255,255,255,.05) 35%, rgba(242,177,26,.12) 50%, transparent 70%);
+      transform:rotate(16deg);
+      animation:sheen 8s linear infinite;
+      pointer-events:none;
+    }
+
+    @keyframes sheen{
+      0%{transform:translateX(-40%) rotate(16deg)}
+      100%{transform:translateX(170%) rotate(16deg)}
+    }
+
+    .section-head{
+      max-width:920px;
+      margin-bottom:2.5rem;
+    }
+
+    .section-kicker{
+      display:inline-flex;
+      align-items:center;
+      gap:.65rem;
+      padding:.55rem .95rem;
+      border-radius:999px;
+      border:1px solid rgba(242,177,26,.16);
+      background:rgba(255,255,255,.03);
+      color:var(--gold-2);
+      font-size:.82rem;
+      font-weight:800;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+      margin-bottom:1rem;
+      font-family:'Montserrat',sans-serif;
+    }
+
+    .section-head h2{
+      font-family:'Orbitron',sans-serif;
+      font-size:clamp(2rem,3.2vw,3.3rem);
+      line-height:1.08;
+      margin-bottom:.95rem;
+      color:var(--gold-2);
+      text-shadow:0 0 18px rgba(242,177,26,.12);
+    }
+
+    .section-head p{
+      color:var(--muted);
+      max-width:70ch;
+      font-size:1rem;
+    }
+
+    /* HEADER */
+    header{
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      height:var(--header-h);
+      z-index:1000;
+      background:rgba(5,5,5,.72);
+      backdrop-filter:blur(14px);
+      border-bottom:1px solid rgba(242,177,26,.12);
+      transition:var(--ease);
+    }
+
+    header.scrolled{
+      background:rgba(5,5,5,.92);
+      box-shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+
+    .nav{
+      height:100%;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:1rem;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:.9rem;
+      min-width:0;
+    }
+
+    .brand-mark{
+      width:56px;
+      height:56px;
+      border-radius:18px;
+      display:grid;
+      place-items:center;
+      font-family:'Orbitron',sans-serif;
+      font-weight:900;
+      font-size:1rem;
+      color:#111;
+      background:linear-gradient(135deg,var(--gold-2),var(--gold));
+      box-shadow:0 14px 34px rgba(242,177,26,.28);
+      flex-shrink:0;
+    }
+
+    .brand-text h1{
+      font-family:'Orbitron',sans-serif;
+      font-size:1rem;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+    }
+
+    .brand-text p{
+      font-size:.84rem;
+      color:#cfcfcf;
+    }
+
+    .nav-links{
+      display:flex;
+      align-items:center;
+      gap:1.4rem;
+      flex-wrap:wrap;
+    }
+
+    .nav-links a{
+      position:relative;
+      font-size:.95rem;
+      font-weight:700;
+      color:#efefef;
+      padding:.2rem 0;
+      transition:var(--ease);
+      font-family:'Montserrat',sans-serif;
+    }
+
+    .nav-links a::after{
+      content:"";
+      position:absolute;
+      left:0;
+      bottom:-6px;
+      width:0;
+      height:2px;
+      border-radius:999px;
+      background:linear-gradient(90deg,var(--gold),var(--gold-2));
+      transition:var(--ease);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active{
+      color:var(--gold-2);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after{
+      width:100%;
+    }
+
+    .nav-toggle{
+      display:none;
+      background:none;
+      border:none;
+      color:#fff;
+      font-size:1.6rem;
+      cursor:pointer;
+    }
+
+    /* HERO */
+    .hero{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      padding-top:calc(var(--header-h) + 2rem);
+      padding-bottom:3rem;
+    }
+
+    .hero-grid{
+      display:grid;
+      grid-template-columns:1.04fr .96fr;
+      gap:2rem;
+      align-items:center;
+    }
+
+    .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap:.75rem;
+      padding:.75rem 1rem;
+      border-radius:999px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(242,177,26,.16);
+      color:var(--gold-2);
+      font-size:.84rem;
+      font-weight:800;
+      letter-spacing:.11em;
+      text-transform:uppercase;
+      margin-bottom:1.35rem;
+      font-family:'Montserrat',sans-serif;
+    }
+
+    .pulse-dot{
+      width:10px;
+      height:10px;
+      border-radius:50%;
+      background:var(--gold);
+      box-shadow:0 0 0 0 rgba(242,177,26,.6);
+      animation:pulse 2s infinite;
+    }
+
+    @keyframes pulse{
+      0%{box-shadow:0 0 0 0 rgba(242,177,26,.6)}
+      70%{box-shadow:0 0 0 14px rgba(242,177,26,0)}
+      100%{box-shadow:0 0 0 0 rgba(242,177,26,0)}
+    }
+
+    .hero h2{
+      font-family:'Orbitron',sans-serif;
+      font-size:clamp(3rem,6vw,5.8rem);
+      line-height:1.02;
+      margin-bottom:1rem;
+      max-width:13ch;
+    }
+
+    .headline-line{
+      display:block;
+    }
+
+    .headline-line.gold{
+      background:linear-gradient(90deg,var(--gold-3),var(--gold-2),var(--gold));
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+      text-shadow:0 0 30px rgba(242,177,26,.16);
+    }
+
+    .typing-wrap{
+      display:inline-block;
+      min-height:1.1em;
+    }
+
+    .type-strip{
+      display:inline-block;
+      white-space:nowrap;
+      overflow:hidden;
+      width:0;
+      max-width:100%;
+      border-right:3px solid var(--gold);
+      animation:typing 2.8s steps(14,end) forwards .35s, blink .85s step-end infinite;
+    }
+
+    @keyframes typing{
+      from{width:0}
+      to{width:14ch}
+    }
+
+    @keyframes blink{
+      50%{border-color:transparent}
+    }
+
+    .hero p{
+      max-width:64ch;
+      color:#d7d7d7;
+      font-size:1.04rem;
+      margin-bottom:1.85rem;
+    }
+
+    .hero-actions{
+      display:flex;
+      gap:1rem;
+      flex-wrap:wrap;
+      margin-bottom:1.8rem;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:.65rem;
+      padding:1rem 1.35rem;
+      border-radius:999px;
+      font-weight:800;
+      transition:var(--ease);
+      border:1px solid transparent;
+      font-family:'Montserrat',sans-serif;
+    }
+
+    .btn-primary{
+      background:linear-gradient(135deg,var(--gold-2),var(--gold));
+      color:#111;
+      box-shadow:0 16px 42px rgba(242,177,26,.24);
+    }
+
+    .btn-primary:hover{
+      transform:translateY(-3px);
+      box-shadow:0 22px 50px rgba(242,177,26,.32);
+    }
+
+    .btn-secondary{
+      background:rgba(255,255,255,.02);
+      color:#fff;
+      border-color:rgba(242,177,26,.2);
+    }
+
+    .btn-secondary:hover{
+      transform:translateY(-3px);
+      background:rgba(255,255,255,.045);
+      border-color:rgba(242,177,26,.32);
+    }
+
+    .hero-stats{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:1rem;
+    }
+
+    .stat{
+      padding:1.15rem;
+      border-radius:20px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(242,177,26,.12);
+      min-height:150px;
+      transition:var(--ease);
+    }
+
+    .stat:hover{
+      transform:translateY(-6px);
+      border-color:rgba(242,177,26,.26);
+    }
+
+    .stat h3{
+      color:var(--gold-2);
+      font-size:1.06rem;
+      margin-bottom:.45rem;
+      font-family:'Montserrat',sans-serif;
+      font-weight:800;
+    }
+
+    .stat p{
+      color:#d2d2d2;
+      font-size:.93rem;
+    }
+
+    /* HERO VISUAL */
+    .hero-visual{
+      position:relative;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:700px;
+      overflow:visible;
+    }
+
+    .orbital{
+      position:relative;
+      width:min(100%, 620px);
+      aspect-ratio:1/1;
+      display:grid;
+      place-items:center;
+    }
+
+    .ring{
+      position:absolute;
+      border-radius:50%;
+      border:1px solid rgba(242,177,26,.16);
+      z-index:1;
+      pointer-events:none;
+    }
+
+    .ring.r1{ inset:0; opacity:.25; animation:spin 18s linear infinite; }
+    .ring.r2{ inset:10%; opacity:.22; animation:spin 14s linear infinite reverse; }
+    .ring.r3{ inset:20%; opacity:.18; animation:spin 10s linear infinite; }
+
+    @keyframes spin{
+      from{transform:rotate(0deg)}
+      to{transform:rotate(360deg)}
+    }
+
+    .orbit-dot{
+      position:absolute;
+      width:18px;
+      height:18px;
+      border-radius:50%;
+      background:linear-gradient(135deg,var(--gold-2),var(--gold));
+      box-shadow:0 0 18px rgba(242,177,26,.4);
+      z-index:2;
+    }
+
+    .d1{top:6%;left:48%}
+    .d2{right:8%;top:52%}
+    .d3{left:12%;bottom:20%}
+
+    .floating-chip{
+      position:absolute;
+      z-index:4;
+      padding:.95rem 1rem;
+      border-radius:18px;
+      background:rgba(8,8,8,.94);
+      border:1px solid rgba(242,177,26,.16);
+      box-shadow:var(--shadow);
+      color:#fff;
+      font-weight:700;
+      font-size:.9rem;
+      max-width:230px;
+      animation:floaty 5s ease-in-out infinite;
+      font-family:'Montserrat',sans-serif;
+    }
+
+    .floating-chip strong{
+      display:block;
+      margin-top:.22rem;
+      color:var(--gold-2);
+      font-size:.96rem;
+    }
+
+    .chip-1{ top:5%; left:-6%; }
+    .chip-2{ right:-8%; bottom:20%; animation-delay:1.2s; }
+    .chip-3{ left:-8%; bottom:2%; animation-delay:.6s; }
+
+    @keyframes floaty{
+      0%,100%{transform:translateY(0)}
+      50%{transform:translateY(-10px)}
+    }
+
+    .profile-card{
+      width:min(100%, 470px);
+      padding:1.5rem;
+      border-radius:32px;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.025)),
+        linear-gradient(145deg, rgba(242,177,26,.08), transparent 45%);
+      border:1px solid rgba(242,177,26,.18);
+      box-shadow:var(--shadow);
+      position:relative;
+      z-index:10;
+      overflow:hidden;
+      transition:transform .25s ease;
+    }
+
+    .profile-card::before{
+      content:"";
+      position:absolute;
+      top:-35%;
+      right:-15%;
+      width:220px;
+      height:220px;
+      border-radius:50%;
+      background:radial-gradient(circle, rgba(242,177,26,.22), transparent 68%);
+      filter:blur(10px);
+    }
+
+    .tag-row{
+      display:flex;
+      flex-wrap:wrap;
+      gap:.7rem;
+      margin-bottom:1rem;
+      position:relative;
+      z-index:1;
+    }
+
+    .tag{
+      padding:.45rem .8rem;
+      border-radius:999px;
+      background:rgba(255,255,255,.04);
+      border:1px solid rgba(242,177,26,.14);
+      color:#f7df9e;
+      font-size:.8rem;
+      font-weight:700;
+      font-family:'Montserrat',sans-serif;
+    }
+
+    .profile-top{
+      display:flex;
+      justify-content:space-between;
+      align-items:flex-start;
+      gap:1rem;
+      margin-bottom:1rem;
+      position:relative;
+      z-index:1;
+    }
+
+    .profile-name h3{
+      font-family:'Orbitron',sans-serif;
+      font-size:1.85rem;
+      line-height:1.08;
+      margin-bottom:.35rem;
+    }
+
+    .profile-name p{
+      color:#d7d7d7;
+      font-size:.95rem;
+    }
+
+    .badge{
+      padding:.85rem 1rem;
+      border-radius:18px;
+      background:linear-gradient(135deg,var(--gold-2),var(--gold));
+      color:#111;
+      font-weight:900;
+      text-align:center;
+      min-width:100px;
+      flex-shrink:0;
+      box-shadow:0 10px 24px rgba(242,177,26,.24);
+      font-family:'Montserrat',sans-serif;
+    }
+
+    .badge span{
+      display:block;
+      font-size:.75rem;
+      opacity:.8;
+    }
+
+    .profile-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:.9rem;
+      position:relative;
+      z-index:1;
+    }
+
+    .profile-mini{
+      padding:1rem;
+      border-radius:18px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.05);
+      min-height:140px;
+      transition:var(--ease);
+    }
+
+    .profile-mini:hover{
+      transform:translateY(-4px);
+      border-color:rgba(242,177,26,.22);
+    }
+
+    .profile-mini h4{
+      color:var(--gold-2);
+      font-size:.92rem;
+      margin-bottom:.4rem;
+      text-transform:uppercase;
+      letter-spacing:.05em;
+      font-family:'Montserrat',sans-serif;
+    }
+
+    .profile-mini p{
+      color:#d7d7d7;
+      font-size:.95rem;
+    }
+
+    /* ABOUT */
+    .about-wrap,
+    .achievement-wrap,
+    .contact-wrap{
+      display:grid;
+      grid-template-columns:1.05fr .95fr;
+      gap:1.2rem;
+      align-items:start;
+    }
+
+    .about-card,
+    .timeline,
+    .achievement-main,
+    .mini-ach,
+    .contact-card,
+    .quote-card{
+      padding:2rem;
+    }
+
+    .about-card p{
+      color:#d7d7d7;
+      margin-bottom:1rem;
+      font-size:1.02rem;
+    }
+
+    .about-highlights{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:1rem;
+      margin-top:1rem;
+    }
+
+    .about-pill{
+      padding:1rem;
+      border-radius:18px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.05);
+      min-height:120px;
+      transition:var(--ease);
+    }
+
+    .about-pill:hover{
+      transform:translateY(-4px);
+      border-color:rgba(242,177,26,.22);
+    }
+
+    .about-pill h3{
+      color:var(--gold-2);
+      font-size:.92rem;
+      margin-bottom:.35rem;
+      text-transform:uppercase;
+      letter-spacing:.05em;
+      font-family:'Montserrat',sans-serif;
+    }
+
+    .about-pill p{
+      margin:0;
+      font-size:.95rem;
+      color:#d4d4d4;
+    }
+
+    .timeline{
+      position:relative;
+      overflow:hidden;
+    }
+
+    .timeline::after{
+      content:"";
+      position:absolute;
+      left:31px;
+      top:34px;
+      bottom:34px;
+      width:2px;
+      background:linear-gradient(180deg, rgba(242,177,26,.75), rgba(242,177,26,.08));
+    }
+
+    .timeline-item{
+      position:relative;
+      padding-left:3.8rem;
+      margin-bottom:1.8rem;
+      max-width:100%;
+      z-index:1;
+    }
+
+    .timeline-item:last-child{ margin-bottom:0; }
+
+    .timeline-item::before{
+      content:"";
+      position:absolute;
+      left:20px;
+      top:.25rem;
+      width:20px;
+      height:20px;
+      border-radius:50%;
+      background:linear-gradient(135deg,var(--gold-2),var(--gold));
+      box-shadow:0 0 0 6px rgba(242,177,26,.12);
+      z-index:2;
+    }
+
+    .timeline-item h3{
+      font-size:1.04rem;
+      margin-bottom:.3rem;
+      overflow-wrap:break-word;
+      font-family:'Montserrat',sans-serif;
+      font-weight:800;
+    }
+
+    .timeline-item p{
+      color:#d2d2d2;
+      font-size:.97rem;
+      line-height:1.8;
+      overflow-wrap:break-word;
+    }
+
+    /* INTERESTS */
+    .interests-grid{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:1.15rem;
+    }
+
+    .interest-card{
+      padding:1.45rem;
+      min-height:260px;
+      transition:var(--ease);
+      position:relative;
+      isolation:isolate;
+    }
+
+    .interest-card:hover{
+      transform:translateY(-10px);
+      border-color:var(--line-2);
+      box-shadow:0 28px 70px rgba(0,0,0,.5);
+    }
+
+    .interest-card::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:
+        radial-gradient(circle at top right, rgba(242,177,26,.16), transparent 35%),
+        linear-gradient(180deg, transparent, rgba(242,177,26,.03));
+      opacity:.85;
+      z-index:-1;
+    }
+
+    .interest-icon{
+      width:62px;
+      height:62px;
+      border-radius:18px;
+      display:grid;
+      place-items:center;
+      font-size:1.75rem;
+      margin-bottom:1rem;
+      background:linear-gradient(135deg, rgba(242,177,26,.18), rgba(242,177,26,.06));
+      border:1px solid rgba(242,177,26,.18);
+    }
+
+    .interest-card h3{
+      font-size:1.18rem;
+      margin-bottom:.55rem;
+      font-family:'Montserrat',sans-serif;
+      font-weight:800;
+    }
+
+    .interest-card p{
+      color:#d0d0d0;
+      font-size:.96rem;
+    }
+
+    .interest-chip{
+      display:inline-block;
+      margin-top:1rem;
+      padding:.4rem .75rem;
+      border-radius:999px;
+      background:rgba(255,255,255,.04);
+      border:1px solid rgba(242,177,26,.12);
+      color:var(--gold-2);
+      font-size:.8rem;
+      font-weight:700;
+      font-family:'Montserrat',sans-serif;
+    }
+
+    /* ACHIEVEMENTS */
+    .achievement-main h3{
+      font-family:'Orbitron',sans-serif;
+      font-size:clamp(1.9rem,3vw,2.8rem);
+      line-height:1.08;
+      margin-bottom:1rem;
+      max-width:16ch;
+    }
+
+    .achievement-label{
+      display:inline-block;
+      padding:.55rem .9rem;
+      border-radius:999px;
+      background:rgba(242,177,26,.1);
+      border:1px solid rgba(242,177,26,.18);
+      color:var(--gold-2);
+      font-weight:800;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      font-size:.78rem;
+      margin-bottom:1rem;
+      font-family:'Montserrat',sans-serif;
+    }
+
+    .achievement-main p{
+      color:#d5d5d5;
+      margin-bottom:1.2rem;
+      max-width:58ch;
+    }
+
+    .achievement-points{
+      display:grid;
+      gap:.9rem;
+      margin-bottom:1.25rem;
+    }
+
+    .point{
+      display:flex;
+      gap:.9rem;
+      align-items:flex-start;
+      padding:1rem;
+      border-radius:18px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.05);
+      transition:var(--ease);
+    }
+
+    .point:hover{
+      transform:translateY(-4px);
+      border-color:rgba(242,177,26,.22);
+    }
+
+    .point-icon{
+      width:42px;
+      height:42px;
+      border-radius:14px;
+      display:grid;
+      place-items:center;
+      flex-shrink:0;
+      background:linear-gradient(135deg,var(--gold-2),var(--gold));
+      color:#111;
+      font-weight:900;
+      font-family:'Montserrat',sans-serif;
+    }
+
+    .point h4{
+      margin-bottom:.25rem;
+      font-size:1rem;
+      font-family:'Montserrat',sans-serif;
+      font-weight:800;
+    }
+
+    .point p{
+      margin:0;
+      font-size:.94rem;
+      color:#d0d0d0;
+    }
+
+    .achievement-side{
+      display:grid;
+      gap:1rem;
+    }
+
+    .mini-ach{
+      min-height:180px;
+      transition:var(--ease);
+    }
+
+    .mini-ach:hover{
+      transform:translateY(-5px);
+      border-color:rgba(242,177,26,.22);
+    }
+
+    .mini-ach h4{
+      color:var(--gold-2);
+      font-size:.9rem;
+      text-transform:uppercase;
+      letter-spacing:.08em;
+      margin-bottom:.45rem;
+      font-family:'Montserrat',sans-serif;
+    }
+
+    .mini-ach h3{
+      font-size:1.35rem;
+      margin-bottom:.5rem;
+      line-height:1.25;
+      font-family:'Montserrat',sans-serif;
+      font-weight:800;
+    }
+
+    .mini-ach p{
+      color:#d1d1d1;
+      font-size:.95rem;
+    }
+
+    .chess-highlight{
+      margin:12px 0 4px;
+      padding:14px;
+      border-radius:16px;
+      background:linear-gradient(135deg,#ffd56b,#f2b11a);
+      color:#111;
+      font-weight:900;
+      text-align:center;
+      font-size:1.08rem;
+      box-shadow:0 10px 25px rgba(242,177,26,.24);
+      font-family:'Montserrat',sans-serif;
+    }
+
+    .counter-grid{
+      display:grid;
+      grid-template-columns:repeat(4,minmax(0,1fr));
+      gap:1rem;
+      margin-top:1.2rem;
+    }
+
+    .counter-card{
+      padding:1.1rem;
+      border-radius:20px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(242,177,26,.12);
+      text-align:center;
+      min-height:118px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      transition:var(--ease);
+    }
+
+    .counter-card:hover{
+      transform:translateY(-4px);
+      border-color:rgba(242,177,26,.22);
+    }
+
+    .counter-number{
+      font-family:'Orbitron',sans-serif;
+      font-size:2rem;
+      line-height:1;
+      color:var(--gold-2);
+      margin-bottom:.45rem;
+    }
+
+    .counter-card p{
+      color:#d3d3d3;
+      font-size:.9rem;
+    }
+
+    .honors-grid{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:1rem;
+      margin-top:1.2rem;
+    }
+
+    .honor-card{
+      padding:1.15rem;
+      border-radius:20px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.05);
+      min-height:145px;
+      transition:var(--ease);
+    }
+
+    .honor-card:hover{
+      transform:translateY(-4px);
+      border-color:rgba(242,177,26,.22);
+    }
+
+    .honor-card h4{
+      color:var(--gold-2);
+      margin-bottom:.45rem;
+      font-size:1rem;
+      font-family:'Montserrat',sans-serif;
+      font-weight:800;
+    }
+
+    .honor-card p{
+      color:#d2d2d2;
+      font-size:.94rem;
+    }
+
+    /* ROADMAP - FIXED SECTION */
+    .roadmap-wrap{
+      position:relative;
+      padding:3rem 2rem 2.4rem;
+    }
+
+    .roadmap-wrap::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:
+        radial-gradient(circle at 50% 15%, rgba(242,177,26,.10), transparent 28%),
+        linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));
+      pointer-events:none;
+    }
+
+    .roadmap-title{
+      text-align:center;
+      margin-bottom:3rem;
+      position:relative;
+      z-index:2;
+    }
+
+    .roadmap-title .tiny{
+      display:block;
+      color:var(--gold-2);
+      font-family:'Montserrat',sans-serif;
+      font-size:.86rem;
+      letter-spacing:.38em;
+      font-weight:800;
+      text-transform:uppercase;
+      margin-bottom:.85rem;
+    }
+
+    .roadmap-title h2{
+      font-family:'Orbitron',sans-serif;
+      font-size:clamp(2.1rem,5vw,4.2rem);
+      line-height:1.08;
+      color:var(--gold-2);
+      text-shadow:0 0 22px rgba(242,177,26,.16);
+    }
+
+    .roadmap-line{
+      position:relative;
+      width:min(1120px, 100%);
+      margin:0 auto;
+      padding:4.8rem 0 0;
+    }
+
+    .roadmap-line::before{
+      content:"";
+      position:absolute;
+      left:2%;
+      right:2%;
+      top:92px;
+      height:7px;
+      border-radius:999px;
+      background:linear-gradient(90deg, var(--gold), var(--gold-2), var(--gold));
+      box-shadow:
+        0 0 0 1px rgba(242,177,26,.16),
+        0 0 24px rgba(242,177,26,.2);
+      z-index:1;
+    }
+
+    .roadmap-grid{
+      display:grid;
+      grid-template-columns:repeat(6, minmax(0,1fr));
+      gap:1rem;
+      position:relative;
+      z-index:2;
+      align-items:start;
+    }
+
+    .roadmap-step{
+      position:relative;
+      text-align:center;
+      padding:0 .35rem;
+      min-width:0;
+    }
+
+    .roadmap-step .node{
+      width:24px;
+      height:24px;
+      border-radius:50%;
+      margin:0 auto 1rem;
+      position:relative;
+      top:31px;
+      background:linear-gradient(135deg,var(--gold-2),var(--gold));
+      box-shadow:
+        0 0 0 6px rgba(242,177,26,.14),
+        0 0 16px rgba(242,177,26,.28);
+      z-index:3;
+    }
+
+    .roadmap-step .year{
+      display:inline-block;
+      margin-top:2.3rem;
+      margin-bottom:.7rem;
+      padding:.38rem .8rem;
+      border-radius:999px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(242,177,26,.16);
+      color:var(--gold-2);
+      font-family:'Montserrat',sans-serif;
+      font-size:.8rem;
+      font-weight:800;
+      letter-spacing:.08em;
+      white-space:nowrap;
+    }
+
+    .roadmap-step h3{
+      font-family:'Montserrat',sans-serif;
+      font-weight:800;
+      font-size:1.02rem;
+      line-height:1.25;
+      margin-bottom:.38rem;
+      color:#fff;
+      min-height:2.6em;
+      display:flex;
+      align-items:flex-end;
+      justify-content:center;
+    }
+
+    .roadmap-step p{
+      color:#d0d0d0;
+      font-size:.92rem;
+      line-height:1.55;
+      max-width:16ch;
+      margin:0 auto;
+    }
+
+    .roadmap-step.highlight h3{
+      color:var(--gold-2);
+    }
+
+    .roadmap-step.highlight .node{
+      transform:scale(1.08);
+      box-shadow:
+        0 0 0 7px rgba(242,177,26,.16),
+        0 0 22px rgba(242,177,26,.34);
+    }
+
+    .roadmap-step.highlight .year{
+      background:linear-gradient(135deg, rgba(255,212,94,.14), rgba(242,177,26,.08));
+      border-color:rgba(242,177,26,.28);
+    }
+
+    /* CONTACT */
+    .contact-card h3,
+    .quote-card h3{
+      font-family:'Orbitron',sans-serif;
+      font-size:1.5rem;
+      margin-bottom:1rem;
+      color:var(--gold-2);
+    }
+
+    .contact-list{
+      display:grid;
+      gap:1rem;
+      margin-top:1.25rem;
+    }
+
+    .contact-item{
+      display:flex;
+      gap:.9rem;
+      align-items:flex-start;
+      padding:1rem;
+      border-radius:18px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.05);
+      transition:var(--ease);
+    }
+
+    .contact-item:hover{
+      transform:translateY(-4px);
+      border-color:rgba(242,177,26,.22);
+    }
+
+    .contact-item span{
+      width:42px;
+      height:42px;
+      display:grid;
+      place-items:center;
+      border-radius:14px;
+      background:linear-gradient(135deg,var(--gold-2),var(--gold));
+      color:#111;
+      font-weight:900;
+      flex-shrink:0;
+    }
+
+    .contact-item h4{
+      margin-bottom:.2rem;
+      font-size:1rem;
+      font-family:'Montserrat',sans-serif;
+      font-weight:800;
+    }
+
+    .contact-item p{
+      color:#d1d1d1;
+      font-size:.95rem;
+      word-break:break-word;
+    }
+
+    .connect-buttons{
+      display:flex;
+      gap:.9rem;
+      flex-wrap:wrap;
+      margin-top:1.25rem;
+    }
+
+    .connect-buttons a{
+      padding:.85rem 1.1rem;
+      border-radius:999px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(242,177,26,.16);
+      font-weight:700;
+      transition:var(--ease);
+      font-family:'Montserrat',sans-serif;
+    }
+
+    .connect-buttons a:hover{
+      transform:translateY(-2px);
+      border-color:rgba(242,177,26,.35);
+      color:var(--gold-2);
+    }
+
+    .quote{
+      font-family:'Orbitron',sans-serif;
+      font-size:clamp(1.55rem,3vw,2.45rem);
+      line-height:1.18;
+      margin-bottom:1rem;
+      background:linear-gradient(90deg,#fff,var(--gold-2),var(--gold));
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+    }
+
+    .quote-sub{
+      color:#d0d0d0;
+      max-width:52ch;
+      margin-bottom:1.35rem;
+    }
+
+    .signature{
+      display:inline-flex;
+      align-items:center;
+      gap:.7rem;
+      padding:.75rem 1rem;
+      border-radius:999px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(242,177,26,.14);
+      color:#f3ddb0;
+      font-weight:700;
+      font-family:'Montserrat',sans-serif;
+    }
+
+    /* FOOTER */
+    footer{
+      padding:2rem 0 3rem;
+      border-top:1px solid rgba(242,177,26,.1);
+      background:rgba(0,0,0,.18);
+    }
+
+    .footer-inner{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:1rem;
+      flex-wrap:wrap;
+    }
+
+    .footer-inner p{
+      color:#bdbdbd;
+      font-size:.95rem;
+    }
+
+    .footer-links{
+      display:flex;
+      gap:1rem;
+      flex-wrap:wrap;
+    }
+
+    .footer-links a{
+      color:#d9d9d9;
+      font-weight:600;
+      transition:var(--ease);
+      font-family:'Montserrat',sans-serif;
+    }
+
+    .footer-links a:hover{
+      color:var(--gold-2);
+    }
+
+    /* REVEAL */
+    .reveal{
+      opacity:0;
+      transform:translateY(34px);
+      transition:opacity .9s ease, transform .9s ease;
+    }
+
+    .reveal.show{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width:1180px){
+      .hero-grid,
+      .about-wrap,
+      .achievement-wrap,
+      .contact-wrap{
+        grid-template-columns:1fr;
+      }
+
+      .hero-visual{
+        min-height:640px;
+      }
+
+      .chip-2{ right:0; bottom:8%; }
+      .chip-3{ left:0; bottom:0; }
+
+      .roadmap-grid{
+        grid-template-columns:repeat(3, minmax(0,1fr));
+        row-gap:2.5rem;
+      }
+
+      .roadmap-line{
+        padding-top:1rem;
+      }
+
+      .roadmap-line::before{
+        display:none;
+      }
+
+      .roadmap-step .node{
+        top:0;
+        margin-bottom:.85rem;
+      }
+
+      .roadmap-step .year{
+        margin-top:0;
+      }
+
+      .roadmap-step{
+        padding:1.1rem;
+        border-radius:22px;
+        background:rgba(255,255,255,.03);
+        border:1px solid rgba(242,177,26,.12);
+      }
+
+      .roadmap-step.highlight{
+        border-color:rgba(242,177,26,.24);
+      }
+    }
+
+    @media (max-width:930px){
+      .interests-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .hero-stats{ grid-template-columns:1fr; }
+      .counter-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .honors-grid{ grid-template-columns:1fr; }
+    }
+
+    @media (max-width:760px){
+      :root{ --header-h:74px; }
+
+      .nav-toggle{ display:block; }
+
+      .nav-links{
+        position:absolute;
+        top:calc(100% + 10px);
+        left:1rem;
+        right:1rem;
+        display:grid;
+        gap:.8rem;
+        padding:1rem;
+        border-radius:20px;
+        background:rgba(10,10,10,.97);
+        border:1px solid rgba(242,177,26,.12);
+        box-shadow:var(--shadow);
+        transform:translateY(-10px);
+        opacity:0;
+        pointer-events:none;
+        transition:var(--ease);
+      }
+
+      .nav-links.open{
+        transform:translateY(0);
+        opacity:1;
+        pointer-events:auto;
+      }
+
+      .hero{
+        min-height:auto;
+        padding-bottom:4rem;
+      }
+
+      .about-highlights,
+      .profile-grid{
+        grid-template-columns:1fr;
+      }
+
+      .interests-grid{
+        grid-template-columns:1fr;
+      }
+
+      .floating-chip{
+        display:none;
+      }
+
+      .brand-text p{
+        display:none;
+      }
+
+      .hero h2{
+        max-width:100%;
+      }
+
+      .typing-wrap{
+        display:block;
+        min-height:auto;
+      }
+
+      .type-strip{
+        width:auto !important;
+        animation:none !important;
+        border-right:none !important;
+        white-space:normal;
+      }
+
+      .roadmap-grid{
+        grid-template-columns:1fr;
+      }
+
+      .roadmap-wrap{
+        padding:2rem 1rem;
+      }
+
+      .roadmap-step h3{
+        min-height:auto;
+      }
+
+      .roadmap-step p{
+        max-width:100%;
+      }
+    }
+
+    @media (max-width:520px){
+      .container{
+        width:min(var(--max), calc(100% - 1rem));
+      }
+
+      .hero h2{
+        font-size:2.35rem;
+      }
+
+      .about-card,
+      .timeline,
+      .achievement-main,
+      .mini-ach,
+      .contact-card,
+      .quote-card{
+        padding:1.25rem;
+      }
+
+      .profile-card{
+        padding:1.15rem;
+      }
+
+      .profile-top{
+        flex-direction:column;
+      }
+
+      .brand-mark{
+        width:46px;
+        height:46px;
+      }
+
+      .counter-grid{
+        grid-template-columns:1fr;
+      }
+
+      .hero-actions,
+      .connect-buttons{
+        flex-direction:column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="aurora">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <header id="header">
+    <div class="container nav">
+      <a href="#home" class="brand">
+        <div class="brand-mark">DA</div>
+        <div class="brand-text">
+          <h1>Darsh Agrawal</h1>
+          <p>Grade 8 • Lakshdham High School</p>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open Menu">☰</button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a href="#achievement">Achievements</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#connect">Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            Future Builder • Student Portfolio
+          </div>
+
+          <h2>
+            <span class="headline-line">Hello, I'm</span>
+            <span class="headline-line gold typing-wrap">
+              <span class="type-strip">Darsh Agrawal.</span>
+            </span>
+          </h2>
+
+          <p>
+            I’m an 8th-grade student from Lakshdham High School with a strong love for strategy, competition, leadership, and innovation. From chessboards and sports fields to aircraft, automobiles, mathematics, and history — I’m driven by curiosity, ambition, and the mindset to think much bigger than ordinary.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-primary">Explore My World</a>
+            <a href="#connect" class="btn btn-secondary">Connect With Me</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat glass">
+              <h3>VVM Exam State Topper</h3>
+              <p>A major academic milestone built on discipline, preparation, and the ability to perform strongly in competitive exams.</p>
+            </div>
+
+            <div class="stat glass">
+              <h3>🏆 National-Level Chess Player</h3>
+              <p>Competitive chess player with an official FIDE rating of 1513, building elite strategic thinking, patience, and high-level decision-making.</p>
+            </div>
+
+            <div class="stat glass">
+              <h3>Leadership & Honours</h3>
+              <p>3-time council member, Student of the Year, Olympiad Ranker, and honoured to hoist the National Flag in school.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="orbital">
+            <div class="ring r1"></div>
+            <div class="ring r2"></div>
+            <div class="ring r3"></div>
+
+            <div class="orbit-dot d1"></div>
+            <div class="orbit-dot d2"></div>
+            <div class="orbit-dot d3"></div>
+
+            <div class="floating-chip chip-1">
+              Chess Profile
+              <strong>National-Level • FIDE 1513</strong>
+            </div>
+
+            <div class="floating-chip chip-2">
+              Dream Goal
+              <strong>Billionaire / Trillionaire Vision</strong>
+            </div>
+
+            <div class="floating-chip chip-3">
+              Sports Edge
+              <strong>Basketball Regional Level</strong>
+            </div>
+
+            <div class="profile-card glass glow-border shine" id="tiltCard">
+              <div class="tag-row">
+                <div class="tag">Grade 8</div>
+                <div class="tag">Leadership</div>
+                <div class="tag">High Ambition</div>
+              </div>
+
+              <div class="profile-top">
+                <div class="profile-name">
+                  <h3>Darsh<br>Agrawal</h3>
+                  <p>Lakshdham High School</p>
+                </div>
+
+                <div class="badge">
+                  <span>Mode</span>
+                  Elite
+                </div>
+              </div>
+
+              <div class="profile-grid">
+                <div class="profile-mini">
+                  <h4>Favourite Subjects</h4>
+                  <p>Maths, History, Geography, Physics</p>
+                </div>
+
+                <div class="profile-mini">
+                  <h4>Core Interests</h4>
+                  <p>Chess, Basketball, Football, Sketching, Aviation, Automobiles</p>
+                </div>
+
+                <div class="profile-mini">
+                  <h4>Achievements</h4>
+                  <p>VVM State Topper, Olympiad Ranker, Student of the Year</p>
+                </div>
+
+                <div class="profile-mini">
+                  <h4>Vision</h4>
+                  <p>To build something massive, meaningful, and impossible to ignore.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">About Me</span>
+          <h2>Ambitious, curious, competitive — and always thinking ahead.</h2>
+          <p>
+            I enjoy learning things that challenge the mind, reward discipline, and reveal how the world works — whether that’s solving a maths problem, studying a historical event, understanding aircraft systems, or planning the next move in a chess game.
+          </p>
+        </div>
+
+        <div class="about-wrap">
+          <div class="about-card glass glow-border reveal">
+            <p>
+              I’m Darsh Agrawal, a student who enjoys combining logic with imagination. I like the precision of mathematics, the stories and patterns of history and geography, and the real-world mechanics behind physics, cars, and aviation. I also enjoy sports because they teach resilience, teamwork, discipline, and the ability to stay calm under pressure.
+            </p>
+
+            <p>
+              What defines me most is that I don’t like staying average. I enjoy setting high targets, competing with myself, and improving in different areas at once — academics, strategy, leadership, sports, and creative thinking. I want to keep building a mindset that is bold, disciplined, and capable of creating something far bigger in the future.
+            </p>
+
+            <div class="about-highlights">
+              <div class="about-pill glass">
+                <h3>Thinker</h3>
+                <p>I enjoy solving, analyzing, and understanding complex ideas instead of just memorizing them.</p>
+              </div>
+
+              <div class="about-pill glass">
+                <h3>Competitor</h3>
+                <p>Chess, basketball, and football push me to stay focused, disciplined, and sharp in pressure situations.</p>
+              </div>
+
+              <div class="about-pill glass">
+                <h3>Leader</h3>
+                <p>School leadership roles have taught me responsibility, trust, and how to represent others with confidence.</p>
+              </div>
+
+              <div class="about-pill glass">
+                <h3>Dreamer with a Plan</h3>
+                <p>I want to think big, build big, and create a future that goes far beyond ordinary success.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline glass glow-border reveal">
+            <div class="timeline-item">
+              <h3>School Life</h3>
+              <p>Studying in Grade 8 at Lakshdham High School while balancing academics, competitions, leadership roles, and personal interests.</p>
+            </div>
+
+            <div class="timeline-item">
+              <h3>Academic Strength</h3>
+              <p>Strong interest in Maths, History, Geography, and Physics — subjects that combine logic, depth, and real-world relevance.</p>
+            </div>
+
+            <div class="timeline-item">
+              <h3>Competitive Edge</h3>
+              <p>National-level chess experience with a FIDE rating of 1513, along with regional-level basketball and a strong love for performance under pressure.</p>
+            </div>
+
+            <div class="timeline-item">
+              <h3>Long-Term Goal</h3>
+              <p>To build extraordinary success, wealth, and impact — with the mindset of someone who aims to lead, innovate, and create at scale.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERESTS -->
+    <section id="interests">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">My Interests</span>
+          <h2>The things that keep my mind active and my energy high.</h2>
+          <p>
+            My interests range from competitive sports and strategic games to creative work and industries built on speed, engineering, and innovation.
+          </p>
+        </div>
+
+        <div class="interests-grid">
+          <article class="interest-card glass glow-border reveal">
+            <div class="interest-icon">♟</div>
+            <h3>Chess</h3>
+            <p>Chess is where I train patience, strategy, pattern recognition, and decision-making. It teaches me how to think several moves ahead and stay composed under pressure.</p>
+            <span class="interest-chip">National-Level • FIDE 1513</span>
+          </article>
+
+          <article class="interest-card glass glow-border reveal">
+            <div class="interest-icon">🏀</div>
+            <h3>Basketball</h3>
+            <p>Basketball keeps me competitive, fast, and focused. It’s a game of movement, teamwork, confidence, and quick decisions — and I’ve competed at the regional level.</p>
+            <span class="interest-chip">Regional Level</span>
+          </article>
+
+          <article class="interest-card glass glow-border reveal">
+            <div class="interest-icon">⚽</div>
+            <h3>Football</h3>
+            <p>Football builds stamina, teamwork, and game sense. I enjoy the pace, the intensity, and the tactical side of the sport.</p>
+            <span class="interest-chip">Competitive Spirit</span>
+          </article>
+
+          <article class="interest-card glass glow-border reveal">
+            <div class="interest-icon">✏</div>
+            <h3>Sketching</h3>
+            <p>Sketching lets me slow down and create. It sharpens observation, imagination, and the ability to turn ideas into visuals.</p>
+            <span class="interest-chip">Creativity</span>
+          </article>
+
+          <article class="interest-card glass glow-border reveal">
+            <div class="interest-icon">🏎</div>
+            <h3>Automobile Industry</h3>
+            <p>I’m fascinated by high-performance cars, design, engineering, and how innovation changes speed, safety, and technology on the road.</p>
+            <span class="interest-chip">Engineering</span>
+          </article>
+
+          <article class="interest-card glass glow-border reveal">
+            <div class="interest-icon">✈</div>
+            <h3>Aviation Industry</h3>
+            <p>Aircraft, aerodynamics, and the scale of aviation make this one of the most exciting industries for me to explore and learn about.</p>
+            <span class="interest-chip">Innovation</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievement">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Achievement Spotlight</span>
+          <h2>Results matter — and these are milestones I’m proud of.</h2>
+          <p>
+            Achievement, for me, is not just about winning. It’s about discipline, consistency, leadership, and proving to myself that I can perform at a high level when it counts.
+          </p>
+        </div>
+
+        <div class="achievement-wrap">
+          <div class="achievement-main glass glow-border shine reveal">
+            <span class="achievement-label">Featured Highlights</span>
+            <h3>Academic Excellence, Leadership, and Competitive Achievement</h3>
+            <p>
+              My journey so far has been built across multiple areas — academics, chess, sports, leadership, and school honours. Each milestone represents discipline, preparation, and the habit of aiming higher every time.
+            </p>
+
+            <div class="achievement-points">
+              <div class="point">
+                <div class="point-icon">01</div>
+                <div>
+                  <h4>VVM State Topper</h4>
+                  <p>Year: 2025 — A major academic achievement that reflects strong preparation, serious focus, and the ability to perform under competition.</p>
+                </div>
+              </div>
+
+              <div class="point">
+                <div class="point-icon">02</div>
+                <div>
+                  <h4>Chess National Player</h4>
+                  <p>Year: 2025 — Competitive chess has shaped my ability to think ahead, remain calm, and make smart decisions under pressure. My official FIDE rating is 1513.</p>
+                </div>
+              </div>
+
+              <div class="point">
+                <div class="point-icon">03</div>
+                <div>
+                  <h4>Regional-Level Basketball Player</h4>
+                  <p>Basketball has strengthened my speed, teamwork, discipline, and confidence in high-pressure situations.</p>
+                </div>
+              </div>
+
+              <div class="point">
+                <div class="point-icon">04</div>
+                <div>
+                  <h4>Olympiad Ranker</h4>
+                  <p>An achievement that reflects academic strength, problem-solving ability, and competitive consistency.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="counter-grid">
+              <div class="counter-card">
+                <div class="counter-number" data-target="1513">0</div>
+                <p>FIDE Rating</p>
+              </div>
+
+              <div class="counter-card">
+                <div class="counter-number" data-target="3">0</div>
+                <p>Times Council Member</p>
+              </div>
+
+              <div class="counter-card">
+                <div class="counter-number" data-target="1">0</div>
+                <p>Student of the Year</p>
+              </div>
+
+              <div class="counter-card">
+                <div class="counter-number" data-target="1">0</div>
+                <p>Flag Hoisting Honour</p>
+              </div>
+            </div>
+
+            <div class="honors-grid">
+              <div class="honor-card">
+                <h4>3-Time School Council Member</h4>
+                <p>Years: 2022, 2025, 2026 — Being trusted repeatedly for a leadership role shows consistency, responsibility, and the ability to represent the school community well.</p>
+              </div>
+
+              <div class="honor-card">
+                <h4>Student of the Year</h4>
+                <p>Year: 2022 — A special recognition that reflects all-round excellence, discipline, contribution, and impact in school life.</p>
+              </div>
+
+              <div class="honor-card">
+                <h4>Indian Flag Honor</h4>
+                <p>Year: 2022 — Being given the honour to hoist the National Flag in school is a moment of pride, trust, and respect that carries deep meaning.</p>
+              </div>
+
+              <div class="honor-card">
+                <h4>Balanced Excellence</h4>
+                <p>What matters most to me is not doing well in only one area, but building strength across academics, sports, leadership, and strategy together.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="achievement-side">
+            <div class="mini-ach glass glow-border reveal">
+              <h4>🏆 Chess Achievement</h4>
+              <h3>National-Level Chess Player</h3>
+              <div class="chess-highlight">FIDE RATING: 1513</div>
+              <p>
+                Year: 2025 — Competing at the national level has strengthened my strategic thinking, patience, calculation skills, and ability to perform under pressure.
+              </p>
+            </div>
+
+            <div class="mini-ach glass glow-border reveal">
+              <h4>Leadership</h4>
+              <h3>Trusted to Represent</h3>
+              <p>3-time council member across 2022, 2025 and 2026, with the honour of hoisting the Indian National Flag in 2022.</p>
+            </div>
+
+            <div class="mini-ach glass glow-border reveal">
+              <h4>Future Direction</h4>
+              <h3>Big Goals, Bigger Execution</h3>
+              <p>My long-term vision is to think and operate at a level where ambition, innovation, leadership, and scale all come together.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <section id="roadmap">
+      <div class="container">
+        <div class="roadmap-wrap glass glow-border reveal">
+          <div class="roadmap-title">
+            <span class="tiny">My Roadmap</span>
+            <h2>The Future I Am Building</h2>
+          </div>
+
+          <div class="roadmap-line">
+            <div class="roadmap-grid">
+              <div class="roadmap-step">
+                <div class="node"></div>
+                <div class="year">Stage 01</div>
+                <h3>Student</h3>
+                <p>Building the foundation through academics, discipline, and early achievements.</p>
+              </div>
+
+              <div class="roadmap-step">
+                <div class="node"></div>
+                <div class="year">Stage 02</div>
+                <h3>Leader</h3>
+                <p>Taking responsibility, leading in school, and learning how to influence with trust.</p>
+              </div>
+
+              <div class="roadmap-step">
+                <div class="node"></div>
+                <div class="year">Stage 03</div>
+                <h3>Innovator</h3>
+                <p>Creating solutions, thinking differently, and building ideas that actually matter.</p>
+              </div>
+
+              <div class="roadmap-step">
+                <div class="node"></div>
+                <div class="year">Stage 04</div>
+                <h3>Entrepreneur</h3>
+                <p>Building ventures, taking bold risks, and turning vision into real-world execution.</p>
+              </div>
+
+              <div class="roadmap-step">
+                <div class="node"></div>
+                <div class="year">Stage 05</div>
+                <h3>Billionaire</h3>
+                <p>Scaling impact globally through innovation, leadership, and extraordinary ambition.</p>
+              </div>
+
+              <div class="roadmap-step highlight">
+                <div class="node"></div>
+                <div class="year">Stage 06</div>
+                <h3>Trillionaire Visionary</h3>
+                <p>Creating a legacy of change, scale, and influence that goes far beyond ordinary success.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONNECT -->
+    <section id="connect">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Connect</span>
+          <h2>If it’s about ideas, competition, innovation, leadership, or growth — I’m interested.</h2>
+          <p>
+            This page is a snapshot of who I am right now: a student with curiosity, competitive spirit, leadership experience, and very large ambitions for the future.
+          </p>
+        </div>
+
+        <div class="contact-wrap">
+          <div class="contact-card glass glow-border reveal">
+            <h3>Let’s Connect</h3>
+            <p style="color:#d4d4d4;">
+              Whether it’s academics, chess, sports, sketching, aviation, ambitious future plans, or just exchanging ideas, I’m always open to learning more and connecting with people who think big.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span>✉</span>
+                <div>
+                  <h4>Email</h4>
+                  <p>imaginelosing710@gmail.com</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span>🏫</span>
+                <div>
+                  <h4>School</h4>
+                  <p>Lakshdham High School</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span>🎓</span>
+                <div>
+                  <h4>Grade</h4>
+                  <p>8th Grade Student</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span>🎯</span>
+                <div>
+                  <h4>Current Focus</h4>
+                  <p>Learning deeply, competing smartly, leading responsibly, and building the mindset for a huge future.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="connect-buttons">
+              <a href="mailto:imaginelosing710@gmail.com">Email Me</a>
+              <a href="#achievement">My Achievements</a>
+              <a href="#about">About Me</a>
+            </div>
+          </div>
+
+          <div class="quote-card glass glow-border shine reveal">
+            <h3>Personal Motto</h3>
+            <div class="quote">
+              “I don’t want an ordinary future. I want to build one that’s impossible to ignore.”
+            </div>
+            <p class="quote-sub">
+              I’m interested in excellence, strategy, innovation, leadership, and growth. This website is only the beginning — a starting point for bigger ideas, stronger achievements, and a future built with ambition.
+            </p>
+            <div class="signature">
+              ⚡ Darsh Agrawal • Future in Progress
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>© 2026 Darsh Agrawal. Designed in a black-and-gold futuristic style.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a href="#achievement">Achievements</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#connect">Connect</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    const header = document.getElementById('header');
+    const sections = document.querySelectorAll('section[id]');
+    const navAnchors = document.querySelectorAll('.nav-links a');
+    const reveals = document.querySelectorAll('.reveal');
+    const tiltCard = document.getElementById('tiltCard');
+    const counters = document.querySelectorAll('.counter-number');
+    let countersStarted = false;
+
+    // Mobile nav
+    navToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    navAnchors.forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    // Header + active link
+    function updateNav(){
+      header.classList.toggle('scrolled', window.scrollY > 20);
+
+      let current = '';
+      sections.forEach(section => {
+        const top = section.offsetTop - 160;
+        if(window.scrollY >= top){
+          current = section.getAttribute('id');
+        }
+      });
+
+      navAnchors.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+      });
+    }
+
+    updateNav();
+    window.addEventListener('scroll', updateNav);
+
+    // Reveal animation
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('show');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    reveals.forEach(el => revealObserver.observe(el));
+
+    // Counter animation
+    const counterSection = document.querySelector('#achievement');
+
+    function animateCounter(el){
+      const target = +el.dataset.target;
+      const duration = target > 100 ? 1800 : 1200;
+      const start = performance.now();
+
+      function update(now){
+        const progress = Math.min((now - start) / duration, 1);
+        const value = Math.floor(progress * target);
+        el.textContent = value;
+        if(progress < 1){
+          requestAnimationFrame(update);
+        }else{
+          el.textContent = target;
+        }
+      }
+
+      requestAnimationFrame(update);
+    }
+
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting && !countersStarted){
+          countersStarted = true;
+          counters.forEach(counter => animateCounter(counter));
+        }
+      });
+    }, { threshold: 0.25 });
+
+    if(counterSection) counterObserver.observe(counterSection);
+
+    // Tilt effect
+    if(tiltCard && window.innerWidth > 900){
+      tiltCard.addEventListener('mousemove', (e) => {
+        const rect = tiltCard.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+        const rotateY = ((x / rect.width) - 0.5) * 8;
+        const rotateX = ((y / rect.height) - 0.5) * -8;
+
+        tiltCard.style.transform =
+          `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-4px)`;
+      });
+
+      tiltCard.addEventListener('mouseleave', () => {
+        tiltCard.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg)';
+      });
+    }
+  </script>
+</body>
+</html>
